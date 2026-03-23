@@ -1,0 +1,10 @@
+
+[
+  {"path": "images/feixingyuan_71.png", "cn": "飞行员", "en": "pilot", "pinyin": "feixingyuan", "index": 71},
+  {"path": "images/jingcha_72.png", "cn": "警察", "en": "police", "pinyin": "jingcha", "index": 72},
+  {"path": "images/gongren_73.png", "cn": "工人", "en": "worker", "pinyin": "gongren", "index": 73},
+  {"path": "images/nvwang_75.png", "cn": "女王", "en": "queen", "pinyin": "nvwang", "index": 75},
+  {"path": "images/yanyuan_76.png", "cn": "演员", "en": "actor", "pinyin": "yanyuan", "index": 76},
+  {"path": "images/kexuejia_78.png", "cn": "科学家", "en": "scientist", "pinyin": "kexuejia", "index": 78},
+  {"path": "images/xiaofangyuan_79.png", "cn": "消防员", "en": "firefighter", "pinyin": "xiaofangyuan", "index": 79}
+]

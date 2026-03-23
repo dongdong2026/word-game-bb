@@ -1,0 +1,184 @@
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --bg-color: #f0f8ff;
+  --en-color: #a9cce3;
+  --cn-color: #f5b7b1;
+  --selected-color: #f1c40f;
+  --text-color: #2c3e50;
+  --safe-area-inset-top: env(safe-area-inset-top);
+  --safe-area-inset-bottom: env(safe-area-inset-bottom);
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  /* Support iPhone notch and safe areas */
+  padding-top: var(--safe-area-inset-top);
+  padding-bottom: var(--safe-area-inset-bottom);
+}
+
+.container {
+  width: 100%;
+  max-width: 800px; /* Increased for 4-column desktop layout */
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin: 1rem 0;
+}
+
+.level-info {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.progress-container {
+  width: 90%;
+  height: 12px;
+  background-color: #e0e6ed;
+  border-radius: 6px;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+}
+
+#progress-bar {
+  height: 100%;
+  width: 5%;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Force 4 columns for 4*4 grid */
+  gap: 8px; /* Slightly tighter gap for mobile 4-col */
+  width: 100%;
+  padding-bottom: 2rem;
+}
+
+/* Tablet & Desktop - Wider gap */
+@media (min-width: 768px) {
+  .grid-container {
+    gap: 15px;
+  }
+  .container {
+    padding: 2rem;
+  }
+}
+
+/* Desktop Wide - Larger gap and items */
+@media (min-width: 1200px) {
+  .grid-container {
+    gap: 20px;
+    max-width: 800px;
+  }
+  .grid-item {
+    min-height: 90px !important;
+    font-size: 1.2rem !important;
+  }
+}
+
+/* Specific iPhone 14 Plus Optimization (428px width) */
+@media (max-width: 428px) {
+  .container {
+    max-width: 428px;
+  }
+  .grid-container {
+    gap: 6px; /* Tightest gap for iPhone 14 Plus width 4-col */
+  }
+  .grid-item {
+    min-height: 65px; /* Adjust height for 4-col layout */
+    font-size: 0.85rem; /* Smaller font for 4-col layout */
+  }
+}
+
+.grid-item {
+  min-height: 80px; 
+  padding: 8px;
+  display: flex;
+  flex-direction: column; /* Vertical layout for image + text */
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  user-select: none;
+  border: 3px solid transparent;
+  background-color: white;
+  
+  /* Text Overflow Handling */
+  overflow: hidden;
+}
+
+.word-img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 4px;
+  pointer-events: none;
+}
+
+/* Optimize touch interaction for mobile */
+.grid-item:active {
+  transform: scale(0.95);
+  opacity: 0.8;
+}
+
+.word-en {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  border-color: #bbdefb;
+}
+
+.word-cn {
+  background-color: #fff9c4;
+  color: #fbc02d;
+  border-color: #fff59d;
+}
+
+.grid-item.selected {
+  background-color: #ffecb3;
+  border-color: #ffa000;
+  transform: scale(1.1) rotate(2deg);
+  box-shadow: 0 8px 20px rgba(255, 160, 0, 0.3);
+  z-index: 2;
+}
+
+.grid-item.matched {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.8);
+  transition: all 0.4s ease;
+}
+
+/* WeChat/Safari specific browser tweaks */
+@supports (-webkit-touch-callout: none) {
+  /* iOS Safari specific fixes if any */
+  .grid-item {
+    -webkit-user-select: none;
+  }
+}

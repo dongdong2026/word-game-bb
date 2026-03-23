@@ -1,0 +1,23 @@
+
+[
+  {"path": "images/laoshi_61.png", "cn": "老师", "en": "teacher", "pinyin": "laoshi", "index": 61},
+  {"path": "images/yisheng_62.png", "cn": "医生", "en": "doctor", "pinyin": "yisheng", "index": 62},
+  {"path": "images/hushi_63.png", "cn": "护士", "en": "nurse", "pinyin": "hushi", "index": 63},
+  {"path": "images/chushi_64.png", "cn": "厨师", "en": "cook", "pinyin": "chushi", "index": 64},
+  {"path": "images/siji_65.png", "cn": "司机", "en": "driver", "pinyin": "siji", "index": 65},
+  {"path": "images/nongmin_66.png", "cn": "农民", "en": "farmer", "pinyin": "nongmin", "index": 66},
+  {"path": "images/geshou_67.png", "cn": "歌手", "en": "singer", "pinyin": "geshou", "index": 67},
+  {"path": "images/wuzhe_68.png", "cn": "舞者", "en": "dancer", "pinyin": "wuzhe", "index": 68},
+  {"path": "images/mianbaoshi_69.png", "cn": "面包师", "en": "baker", "pinyin": "mianbaoshi", "index": 69},
+  {"path": "images/huajia_70.png", "cn": "画家", "en": "artist", "pinyin": "huajia", "index": 70},
+  {"path": "images/feixingyuan_71.png", "cn": "飞行员", "en": "pilot", "pinyin": "feixingyuan", "index": 71},
+  {"path": "images/jingcha_72.png", "cn": "警察", "en": "police", "pinyin": "jingcha", "index": 72},
+  {"path": "images/gongren_73.png", "cn": "工人", "en": "worker", "pinyin": "gongren", "index": 73},
+  {"path": "images/guowang_74.png", "cn": "国王", "en": "king", "pinyin": "guowang", "index": 74},
+  {"path": "images/nvwang_75.png", "cn": "女王", "en": "queen", "pinyin": "nvwang", "index": 75},
+  {"path": "images/yanyuan_76.png", "cn": "演员", "en": "actor", "pinyin": "yanyuan", "index": 76},
+  {"path": "images/shuishou_77.png", "cn": "水手", "en": "sailor", "pinyin": "shuishou", "index": 77},
+  {"path": "images/kexuejia_78.png", "cn": "科学家", "en": "scientist", "pinyin": "kexuejia", "index": 78},
+  {"path": "images/xiaofangyuan_79.png", "cn": "消防员", "en": "firefighter", "pinyin": "xiaofangyuan", "index": 79},
+  {"path": "images/yayi_80.png", "cn": "牙医", "en": "dentist", "pinyin": "yayi", "index": 80}
+]

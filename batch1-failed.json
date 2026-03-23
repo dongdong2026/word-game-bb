@@ -1,0 +1,10 @@
+
+[
+  {"path": "images/qingwa_36.png", "cn": "青蛙", "en": "frog", "pinyin": "qingwa", "index": 36},
+  {"path": "images/mifeng_38.png", "cn": "蜜蜂", "en": "bee", "pinyin": "mifeng", "index": 38},
+  {"path": "images/mayi_39.png", "cn": "蚂蚁", "en": "ant", "pinyin": "mayi", "index": 39},
+  {"path": "images/gonggongqiche_42.png", "cn": "公共汽车", "en": "bus", "pinyin": "gonggongqiche", "index": 42},
+  {"path": "images/zixingche_45.png", "cn": "自行车", "en": "bike", "pinyin": "zixingche", "index": 45},
+  {"path": "images/kache_47.png", "cn": "卡车", "en": "truck", "pinyin": "kache", "index": 47},
+  {"path": "images/huojian_50.png", "cn": "火箭", "en": "rocket", "pinyin": "huojian", "index": 50}
+]

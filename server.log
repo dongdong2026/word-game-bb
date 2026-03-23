@@ -1,0 +1,22 @@
+::1 - - [23/Mar/2026 17:11:25] "GET / HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /style.css HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /words.js HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /script.js HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/yizi_4.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/chuang_6.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/shu_2.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/qiu_1.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/pingguo_7.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/beizi_3.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/zhuozi_5.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] "GET /images/xiangjiao_8.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:25] code 404, message File not found
+::1 - - [23/Mar/2026 17:11:25] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/wanju_15.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/hezi_16.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/niunai_9.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/mianbao_11.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/shui_10.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/jidan_12.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/maozi_14.png HTTP/1.1" 200 -
+::1 - - [23/Mar/2026 17:11:46] "GET /images/xiezi_13.png HTTP/1.1" 200 -
