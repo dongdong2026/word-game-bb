@@ -1,0 +1,12 @@
+# 临时文件
+*.log
+*.json
+*.py
+*.sh
+*.js
+
+# IDE
+.DS_Store
+
+# 临时目录
+tmp-openclaw/
